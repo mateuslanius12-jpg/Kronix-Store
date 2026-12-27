@@ -1,0 +1,9 @@
+{
+  "name": "kronix-store-bot",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node src/index.js", "test": "node --test" },
+  "dependencies": { "discord.js": "^14.17.0", "pg": "^8.13.0" }
+}

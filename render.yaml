@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: kronix-store-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - { key: DISCORD_TOKEN, sync: false }
+      - { key: GUILD_ID, sync: false }
+      - { key: DATABASE_URL, sync: false }
+      - { key: DATABASE_SSL, value: "false" }
+      - { key: MP_ENABLED, value: "false" }
+      - { key: MP_ACCESS_TOKEN, sync: false }
+      - { key: MP_WEBHOOK_SECRET, sync: false }
